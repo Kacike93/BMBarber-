@@ -18,8 +18,8 @@ const EQUIPS_CONFIG = [
   { id: "senior-a",        grup: "masculi", curt: "Sènior A", nom: "Sènior A masculí",  equip: 201858, fase: 1038541 },
   { id: "senior-b",        grup: "masculi", curt: "Sènior B", nom: "Sènior B masculí",  equip: 201861, fase: 1038564 },
   { id: "master-masculi",  grup: "masculi", curt: "Màster",   nom: "Màster masculí",    equip: 222713, fase: 1040350 },
-  { id: "juvenil-masculi", grup: "masculi", curt: "Juvenil",  nom: "Juvenil masculí",   equip: 201865, fase: 1038641 },
-  { id: "cadet-masculi",   grup: "masculi", curt: "Cadet",    nom: "Cadet masculí",     equip: 212802, fase: 1038648 },
+  { id: "juvenil-masculi", grup: "masculi", curt: "Juvenil",  nom: "Juvenil masculí",   equip: 201865, fase: 1041170 },
+  { id: "cadet-masculi",   grup: "masculi", curt: "Cadet",    nom: "Cadet masculí",     equip: 212802, fase: 1041175 },
   { id: "infantil-masculi",grup: "masculi", curt: "Infantil A", nom: "Infantil A masculí", equip: 201867, fase: 1038654 },
   { id: "infantil-atletic-masculi", grup: "masculi", curt: "Infantil Atlètic", nom: "Infantil Atlètic masculí", equip: 225709, fase: 1038760 },
   // FEMENÍ
